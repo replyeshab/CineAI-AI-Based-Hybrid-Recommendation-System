@@ -247,13 +247,9 @@ CineAI evaluates taste-based recommendations and movie discovery separately usin
 - The LightGBM taste model shows promising results against the evaluated baselines under the current taste protocol.
 - The discovery pipeline has room for improvement, with the current LightGBM ranker trailing ALS on key ranking metrics.
 - These findings are guiding the next round of experiments and pipeline improvements.
-  ![Movie Recommendations](Modelresults_v1.png)
+  ![Movie Recommendations](Model_results_2.png)
 
 ### 🚧 Currently Working On
-- **Improving discovery ranking:** Refining the discovery pipeline to improve recommendation relevance and ranking quality.
-- **Feature engineering:** Investigating how recommendation signals, including recency, can contribute to discovery performance.
-- **Data quality:** Validating and improving the training data to support more reliable evaluation.
-- **Model evaluation:** Comparing updated implementations against existing baselines under consistent evaluation conditions.
 - **Pipeline consistency:** Ensuring training and inference use compatible features and processing logic.
 
 CineAI is an ongoing project. Improvements to discovery performance will be evaluated experimentally rather than assumed from individual feature changes.
