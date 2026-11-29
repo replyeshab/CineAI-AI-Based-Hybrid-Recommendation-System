@@ -246,7 +246,7 @@ CineAI evaluates taste-based recommendations and movie discovery separately usin
 ### Current Findings
 - The LightGBM taste model shows promising results against the evaluated baselines under the current taste protocol.
 - These findings are guiding the next round of experiments and pipeline improvements.
-  ![Movie Recommendations](Model_results_2.png)
+  ![Movie Recommendations](Model_results2.png)
 
 ### 🚧 Currently Working On
 - **Pipeline consistency:** Ensuring training and inference use compatible features and processing logic.
